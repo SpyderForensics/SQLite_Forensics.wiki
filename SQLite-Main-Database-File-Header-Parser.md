@@ -39,14 +39,36 @@ This script is very simple to use, just requires an input and an output.
 
 A table will be output in the console window displaying all the extracted information.
 
+**Example Console Output**
+
 ![image](https://github.com/SpyderForensics/SQLite_Forensics/assets/170763294/8e1577e4-bba3-4988-98c7-9a01ecbce29d)
 
 ### CSV Output
 
 If the -o switch is used, the information presented in the console will be exported to a csv file in the specified location.
 
+**Example CSV Output**
+
 ![image](https://github.com/SpyderForensics/SQLite_Forensics/assets/170763294/7db4724c-e79a-43c8-9911-73212bb8a194)
 
+### Logging
 
+This python script does include logging.
+ 
+1. When using the -o switch a log file will be created in the output location with the same name as the CSV file. 
+2. If the -o switch is not used a log file will be created in the script location called 'Spyder_SQLiteHeaderParser.log'
+
+The following information is logged:
+
+* Script Execution Time
+* Input file name
+* Input file full path
+* Other informational entries
+* Error if the input file is not found
+* Error if the input file is not an SQLite Database
+
+**Example Log**
+
+![image](https://github.com/SpyderForensics/SQLite_Forensics/assets/170763294/57b7de0b-fa9b-4b76-865b-00bd4f2c8be5)
 
 
