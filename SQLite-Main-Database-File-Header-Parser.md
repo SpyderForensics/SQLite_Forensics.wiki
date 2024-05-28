@@ -15,7 +15,7 @@ Whilst all the entries in the header may not be important from a forensic perspe
 
 **Vacuuming Information:** SQLite does have vacuuming functionality which will truncate freelist pages at the end of a transaction. In the header we get information about whether auto vacuum is enabled (all freelist pages are truncated) and whether incremental vacuuming is enabled (only a set number of freelist pages are truncated). During an examination, if you don't find freelist pages then this could be the reason why. When vacuuming is enabled, pointer map pages will be present which need to be accounted for when mapping out the pages in the database.
 
-**Text Encoding:** SQLite supports UTF-8, UTF-16 BE and UTF-16 LE text encoding. If you are parsing out a database at the physical level such as carving records from page unallocated space you will need to understand how text strings are encoded (Serial Type of N≥13 and Odd in the payload header of a record).
+**Text Encoding:** SQLite supports UTF-8, UTF-16 BE and UTF-16 LE text encoding. If you are parsing out a database at the physical level such as carving records from page unallocated space you will need to understand how text strings are encoded (Serial Type of N≥13 and Odd in the payload header of a record where N is the value derived from decoding the Record Keys).
 
 # Requirements
 
