@@ -21,7 +21,7 @@ Whilst all the entries in the header may not be important from a forensic perspe
 
 The script utilizes the prettytable module to output a table in the console. This is included for training purposes.
 
-The prettytable module can installed using "pip install prettytable"
+The prettytable module can be installed using "pip install prettytable"
 
 # Usage
 
@@ -29,7 +29,7 @@ This script is very simple to use, just requires an input and an output.
 
 **-h, --help**   displays the help menu
 
-**-i**          file path to the SQLite Main Database File (Required)
+**-i**          file path to the SQLite Main Database File (required)
 
 **-o**         path to output the csv file including the name
 
@@ -37,13 +37,13 @@ This script is very simple to use, just requires an input and an output.
 
 ### Console Output
 
-A table will be output in the console window display all the extracted information.
+A table will be output in the console window displaying all the extracted information.
 
 ![image](https://github.com/SpyderForensics/SQLite_Forensics/assets/170763294/8e1577e4-bba3-4988-98c7-9a01ecbce29d)
 
 ### CSV Output
 
-If the -o switch is used, the information presented in the console will be exported to a csv in the specified location.
+If the -o switch is used, the information presented in the console will be exported to a csv file in the specified location.
 
 ![image](https://github.com/SpyderForensics/SQLite_Forensics/assets/170763294/7db4724c-e79a-43c8-9911-73212bb8a194)
 
