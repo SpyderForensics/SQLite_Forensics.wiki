@@ -1,3 +1,5 @@
+# Overview
+
 The Spyder Forensics SQLite Main Database file header parser will extract all the informational entries that can be found in the header for an SQLite Database.
 
 The SQLite main database file header comprises the first 100 bytes of the file header and contains all the information needed to decode the database.
@@ -15,6 +17,10 @@ Whilst all the entries in the header may not be important from a forensic perspe
 
 **Text Encoding:** SQLite supports UTF-8, UTF-16 BE and UTF-16 LE text encoding. If you are parsing out a database at the physical level such as carving records from page unallocated space you will need to understand how text strings are encoded (Serial Type of N≥13 and Odd in the payload header of a record).
 
+# Requirements
 
+The script utilizes the prettytable module to output a table in the console. This is included for training purposes.
 
- 
+The prettytable module can installed using "pip install prettytable"
+
+# Usage
