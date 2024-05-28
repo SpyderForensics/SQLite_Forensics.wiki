@@ -25,7 +25,7 @@ The prettytable module can installed using "pip install prettytable"
 
 # Usage
 
-This script is very simple to use and simply requires an input and an output
+This script is very simple to use, just requires an input and an output.
 
 **-h, --help**   displays the help menu
 
@@ -34,3 +34,19 @@ This script is very simple to use and simply requires an input and an output
 **-o**         path to output the csv file including the name
 
 **Example Usage:** SF_SQLite_Header_Parser.py -i C:\Evidence\mmssms.db -o C:\Reports\mmssms_sqliteheaderinfo.csv.
+
+### Console Output
+
+A table will be output in the console window display all the extracted information.
+
+![image](https://github.com/SpyderForensics/SQLite_Forensics/assets/170763294/8e1577e4-bba3-4988-98c7-9a01ecbce29d)
+
+### CSV Output
+
+If the -o switch is used, the information presented in the console will be exported to a csv in the specified location.
+
+![image](https://github.com/SpyderForensics/SQLite_Forensics/assets/170763294/7db4724c-e79a-43c8-9911-73212bb8a194)
+
+
+
+
