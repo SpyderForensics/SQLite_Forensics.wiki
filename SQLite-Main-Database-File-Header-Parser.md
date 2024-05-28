@@ -24,3 +24,13 @@ The script utilizes the prettytable module to output a table in the console. Thi
 The prettytable module can installed using "pip install prettytable"
 
 # Usage
+
+This script is very simple to use and simply requires an input and an output
+
+**-h, --help**   displays the help menu
+
+**-i**          file path to the SQLite Main Database File (Required)
+
+**-o**         path to output the csv file including the name
+
+**Example Usage:** SF_SQLite_Header_Parser.py -i C:\Evidence\mmssms.db -o C:\Reports\mmssms_sqliteheaderinfo.csv.
