@@ -71,4 +71,11 @@ The following information is logged:
 
 ![image](https://github.com/SpyderForensics/SQLite_Forensics/assets/170763294/57b7de0b-fa9b-4b76-865b-00bd4f2c8be5)
 
+# Release History
 
+**v1.0 2024-05-23**
+* Initial Release
+
+**v1.1 2024-06-24**
+* Shortened the width of the pretty table columns to display better on lower resolution screens
+* Fixed an issue with CSV writer where there was no escape character set
