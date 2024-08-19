@@ -82,3 +82,4 @@ The following information is logged:
 
 **v1.2 2024-08-19**
 * Fixed a syntax warning on the help page due to the \ in the folder paths being interpreted as escape characters
+* Updated Examiner Tips
