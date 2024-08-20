@@ -2,7 +2,7 @@
 
 The Spyder Forensics SQLite Main Database file header parser will extract all the informational entries that can be found in the header for an SQLite Database.
 
-The SQLite main database file header comprises the first 100 bytes of the file header and contains all the information needed to decode the database.
+The SQLite main database file header comprises the first 100 bytes of the file and contains all the information needed to decode the database.
 Whilst all the entries in the header may not be important from a forensic perspective, some are very useful.
 
 **Below are some useful entries:**
